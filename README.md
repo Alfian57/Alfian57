@@ -44,7 +44,7 @@
   <a href="https://linkedin.com/in/alfian-gading-saputra" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/gading.57" target="_blank">
+  <a href="https://instagram.com/gading_.57" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-B44C12?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:alfiangadingsaputra@gmail.com">
